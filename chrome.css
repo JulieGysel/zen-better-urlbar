@@ -1,0 +1,16 @@
+
+@media (-moz-bool-pref: "mod.zen_better_urlbar.enable_top_offset") {
+	#urlbar[open][zen-floating-urlbar='true'] {
+		top: var(--mod-better_urlbar-top_offset) !important;
+	}
+}
+
+@media (-moz-bool-pref: "mod.zen_better_urlbar.enable_centering") {
+	[zen-compact-mode='false'] {
+		#urlbar[open][zen-floating-urlbar='true'] {
+			left: calc(50% + var(--actual-zen-sidebar-width)/2) !important;
+		}
+	}
+}
+
+

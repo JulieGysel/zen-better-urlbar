@@ -1,0 +1,19 @@
+[
+	{
+		"property": "mod.zen_better_urlbar.enable_centering",
+		"label": "Enable better centering",
+		"type": "checkbox",
+	},
+	{
+		"property": "mod.zen_better_urlbar.enable_top_offset",
+		"label": "Enable custom top offset",
+		"type": "checkbox",
+	},
+	{
+		"property": "mod.zen_better_urlbar.top_offset",
+		"label": "Top offset",
+		"type": "string",
+		"defaultValue": "50%",
+		"placeholder": "e.g. 50px or 10%",
+	},
+]
